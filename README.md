@@ -13,3 +13,4 @@ Requires Python 3.10 or later.
 ```bash
 python main.py
 ```
+made for SE practical exam 
